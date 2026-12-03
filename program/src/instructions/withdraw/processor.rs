@@ -84,16 +84,15 @@ pub fn process_withdraw(program_id: &Address, accounts: &[AccountView], instruct
         let escrow_data = ix.accounts.escrow.try_borrow()?;
         let escrow = Escrow::from_bytes(&escrow_data)?;
         escrow.with_signer(|signers| {
-            TransferChecked {
-                from: ix.accounts.vault,
-                mint: ix.accounts.mint,
-                to: ix.accounts.withdrawer_token_account,
-                authority: ix.accounts.escrow,
+            TransferChecked::new(
+                ix.accounts.vault,
+                ix.accounts.mint,
+                ix.accounts.withdrawer_token_account,
+                ix.accounts.escrow,
                 amount,
                 decimals,
-                token_program: ix.accounts.token_program.address(),
-            }
-            .invoke_signed(signers)
+            )
+            .invoke_signed_with_unverified_program(signers, ix.accounts.token_program.address())
         })?;
     }
 

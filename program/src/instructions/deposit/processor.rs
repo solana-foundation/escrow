@@ -96,16 +96,15 @@ pub fn process_deposit(program_id: &Address, accounts: &[AccountView], instructi
     // Transfer tokens from depositor to vault
     let decimals = get_mint_decimals(ix.accounts.mint)?;
 
-    TransferChecked {
-        from: ix.accounts.depositor_token_account,
-        mint: ix.accounts.mint,
-        to: ix.accounts.vault,
-        authority: ix.accounts.depositor,
-        amount: ix.data.amount,
+    TransferChecked::new(
+        ix.accounts.depositor_token_account,
+        ix.accounts.mint,
+        ix.accounts.vault,
+        ix.accounts.depositor,
+        ix.data.amount,
         decimals,
-        token_program: ix.accounts.token_program.address(),
-    }
-    .invoke()?;
+    )
+    .invoke_with_unverified_program(ix.accounts.token_program.address())?;
 
     // Invoke post-deposit hook if configured
     if let Some(ref hook) = hook_data {
