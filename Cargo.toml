@@ -24,7 +24,7 @@ unexpected_cfgs = { level = "warn", check-cfg = [
 ] }
 
 [workspace.dependencies]
-codama = "^0.9.2"
+codama = "^1.0.0"
 serde_json = "^1.0.145"
 const-crypto = "^0.3.0"
 pinocchio = "^0.12.0"
