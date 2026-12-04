@@ -11,15 +11,15 @@ litesvm = "^0.18.1"
 escrow-program-client = { package = "escrow", path = "../../clients/rust", features = [
     "fetch",
 ], default-features = false }
-solana-sdk = "4.0.1"
-solana-program = "4.0.0"
+solana-sdk = "4.1.0"
+solana-program = "5.0.0"
 solana-account = "4.7"
 spl-token-interface = "3.0.0"
 spl-associated-token-account = { version = "8.0.0", features = [
     "no-entrypoint",
 ] }
-solana-system-interface = "3.2.0"
-solana-address = "2.0.0"
+solana-system-interface = "3.3.0"
+solana-address = "2.8.0"
 spl-token-2022 = { version = "11.0.0", features = ["no-entrypoint"] }
 tabled = "0.21"
 dtor = "1.0"
