@@ -1,12 +1,6 @@
 {
   "additionalPrograms": [
     {
-      "accounts": [],
-      "constants": [],
-      "definedTypes": [],
-      "errors": [],
-      "events": [],
-      "instructions": [],
       "kind": "programNode",
       "name": "associatedToken",
       "pdas": [
@@ -47,7 +41,6 @@
     "accounts": [
       {
         "data": {
-          "fields": [],
           "kind": "structTypeNode"
         },
         "kind": "accountNode",
@@ -323,7 +316,6 @@
         }
       }
     ],
-    "constants": [],
     "definedTypes": [
       {
         "kind": "definedTypeNode",
@@ -790,7 +782,6 @@
         "name": "escrowImmutable"
       }
     ],
-    "events": [],
     "instructions": [
       {
         "accounts": [
@@ -894,6 +885,10 @@
               "number": 0
             },
             "defaultValueStrategy": "omitted",
+            "display": {
+              "kind": "structFieldDisplayNode",
+              "skip": "always"
+            },
             "kind": "instructionArgumentNode",
             "name": "discriminator",
             "type": {
@@ -1028,6 +1023,10 @@
               "number": 1
             },
             "defaultValueStrategy": "omitted",
+            "display": {
+              "kind": "structFieldDisplayNode",
+              "skip": "always"
+            },
             "kind": "instructionArgumentNode",
             "name": "discriminator",
             "type": {
@@ -1171,6 +1170,10 @@
               "number": 2
             },
             "defaultValueStrategy": "omitted",
+            "display": {
+              "kind": "structFieldDisplayNode",
+              "skip": "always"
+            },
             "kind": "instructionArgumentNode",
             "name": "discriminator",
             "type": {
@@ -1519,6 +1522,10 @@
               "number": 3
             },
             "defaultValueStrategy": "omitted",
+            "display": {
+              "kind": "structFieldDisplayNode",
+              "skip": "always"
+            },
             "kind": "instructionArgumentNode",
             "name": "discriminator",
             "type": {
@@ -1623,6 +1630,10 @@
               "number": 4
             },
             "defaultValueStrategy": "omitted",
+            "display": {
+              "kind": "structFieldDisplayNode",
+              "skip": "always"
+            },
             "kind": "instructionArgumentNode",
             "name": "discriminator",
             "type": {
@@ -1867,6 +1878,10 @@
               "number": 5
             },
             "defaultValueStrategy": "omitted",
+            "display": {
+              "kind": "structFieldDisplayNode",
+              "skip": "always"
+            },
             "kind": "instructionArgumentNode",
             "name": "discriminator",
             "type": {
@@ -2103,6 +2118,10 @@
               "number": 6
             },
             "defaultValueStrategy": "omitted",
+            "display": {
+              "kind": "structFieldDisplayNode",
+              "skip": "always"
+            },
             "kind": "instructionArgumentNode",
             "name": "discriminator",
             "type": {
@@ -2254,6 +2273,10 @@
               "number": 7
             },
             "defaultValueStrategy": "omitted",
+            "display": {
+              "kind": "structFieldDisplayNode",
+              "skip": "always"
+            },
             "kind": "instructionArgumentNode",
             "name": "discriminator",
             "type": {
@@ -2375,6 +2398,10 @@
               "number": 8
             },
             "defaultValueStrategy": "omitted",
+            "display": {
+              "kind": "structFieldDisplayNode",
+              "skip": "always"
+            },
             "kind": "instructionArgumentNode",
             "name": "discriminator",
             "type": {
@@ -2503,6 +2530,10 @@
               "number": 9
             },
             "defaultValueStrategy": "omitted",
+            "display": {
+              "kind": "structFieldDisplayNode",
+              "skip": "always"
+            },
             "kind": "instructionArgumentNode",
             "name": "discriminator",
             "type": {
@@ -2637,6 +2668,10 @@
               "number": 10
             },
             "defaultValueStrategy": "omitted",
+            "display": {
+              "kind": "structFieldDisplayNode",
+              "skip": "always"
+            },
             "kind": "instructionArgumentNode",
             "name": "discriminator",
             "type": {
@@ -2780,6 +2815,10 @@
               "number": 11
             },
             "defaultValueStrategy": "omitted",
+            "display": {
+              "kind": "structFieldDisplayNode",
+              "skip": "always"
+            },
             "kind": "instructionArgumentNode",
             "name": "discriminator",
             "type": {
@@ -2875,6 +2914,10 @@
               "number": 12
             },
             "defaultValueStrategy": "omitted",
+            "display": {
+              "kind": "structFieldDisplayNode",
+              "skip": "always"
+            },
             "kind": "instructionArgumentNode",
             "name": "discriminator",
             "type": {
@@ -3044,5 +3087,5 @@
     "version": "0.0.1"
   },
   "standard": "codama",
-  "version": "1.6.0"
+  "version": "1.8.0"
 }
