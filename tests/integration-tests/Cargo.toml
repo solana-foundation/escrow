@@ -13,7 +13,7 @@ escrow-program-client = { package = "escrow", path = "../../clients/rust", featu
 ], default-features = false }
 solana-sdk = "4.1.0"
 solana-program = "5.0.0"
-solana-account = "4.7"
+solana-account = "5.4"
 spl-token-interface = "3.0.0"
 spl-associated-token-account = { version = "8.0.0", features = [
     "no-entrypoint",
