@@ -35,6 +35,12 @@ pub fn process_instruction(_program_id: &Address, accounts: &mut [AccountView], 
         _ => return Err(ProgramError::InvalidInstructionData),
     }
 
+    for account in accounts.iter() {
+        if account.is_signer() || account.is_writable() {
+            return Err(ProgramError::Custom(43));
+        }
+    }
+
     Ok(())
 }
 
